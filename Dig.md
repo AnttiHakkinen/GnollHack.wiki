@@ -1,7 +1,7 @@
 ## Dig
 ### Level 2 transmutation spell
 
-Attribute:               	Higher of intelligence and wisdom
+Attribute:               	Higher of intelligence and wisdom\n
 Success chance:           	50% 
 Mana cost:                	10.0
 Casting time:             	1 round
