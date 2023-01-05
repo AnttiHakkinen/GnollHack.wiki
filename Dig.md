@@ -4,6 +4,7 @@
 Attribute:               	Higher of intelligence and wisdom
 
 Success chance:           	50% 
+
 Mana cost:                	10.0
 Casting time:             	1 round
 Spell cooldown:           	None
