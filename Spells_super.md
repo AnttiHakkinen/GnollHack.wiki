@@ -1,2 +1,2 @@
 # Spell Schools
-## * [Transmutation Spells (Dig)](../AnttiHakkinen/GnollHack.wiki/Spell_dig.md)
+## * [Transmutation Spells (Dig)](../Spell_dig.md)
