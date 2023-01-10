@@ -1,2 +1,2 @@
 # Spell Schools
-## [Transmutation Spells (Dig)](/Spells/Spell_dig.md)
+## [Transmutation Spells (Dig)](Spell_dig)
