@@ -1,0 +1,1 @@
+&copy; [Sound Mind Games](https://soundmindgames.org) 2020–2022
