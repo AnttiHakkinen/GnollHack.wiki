@@ -1,7 +1,7 @@
 # Spell Schools
-## [Spells (Dig)](spells_for_wiki\dig)
+## [Spells (Dig)](dig.md)
 ## [Spells (Knock)](knock)
-## [Spells (Wizard Lock)](spells_for_wiki\wizard lock)
+## [Spells (Wizard Lock)](wizard lock.md)
 * Abjuration Spells — Int/Wis, Non-somatic
 * Arcane Spells — Int, Somatic
 * Celestial Spells — Wis/Cha, Non-somatic
