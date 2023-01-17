@@ -1,8 +1,9 @@
 # Spell Schools
 ## [Spells (Dig)](Dig.md)
-## [Spells (Knock)](Knock)
+## [Spells (Knock)](Knock.md)
 ## [Spells (Wizard Lock)](Wizard-lock.md)
-## [Spells (Create Gold Golem)](Create-gold-golem)
+## [Spells (Create Gold Golem)](Create-gold-golem.md)
+## [Spells (Create Paper Golem)](Create-paper-golem.md)
 * Abjuration Spells — Int/Wis, Non-somatic
 * Arcane Spells — Int, Somatic
 * Celestial Spells — Wis/Cha, Non-somatic
