@@ -1,0 +1,17 @@
+## Level 9 celestial spell
+
+Attribute:                Higher of wisdom and charisma
+Mana cost:                50.0
+Casting time:             1 round
+Spell cooldown:           None
+Targeting:                Ray that explodes on hit
+Range:                    90'
+Damage:                   36d6
+Level bonus:              3d6 per 2 caster levels
+Damage type:              Celestial
+Train chance:             50% 
+Components:               Verbal, Material
+Material components - 40 castings:
+  1 - a nugget of mithril ore  2 - a feather  3 - a noncursed holy symbol as a catalyst
+Spell statistics: Average damage is 126.0
+Item description:         Conjures a great storm of celestial energy upon target

@@ -1,8 +1,6 @@
-Wizard-lock
-Minor transmutation cantrip
+## Minor transmutation cantrip
 
 Attribute:                Higher of intelligence and wisdom
-Success chance:           110%
 Mana cost:                4.0
 Casting time:             1 round
 Spell cooldown:           None
