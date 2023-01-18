@@ -1,17 +1,19 @@
 ## Level 7 arcane spell
 
-Attribute:                Intelligence
-Mana cost:                30.0
-Casting time:             1 round
-Spell cooldown:           None
-Targeting:                One target in selected direction
-Range:                    60'
-Damage:                   12d6
+Attribute:                Intelligence  
+Mana cost:                30.0  
+Casting time:             1 round  
+Spell cooldown:           None  
+Targeting:                One target in selected direction  
+Range:                    60'  
+Damage:                   12d6  
 Level bonus:              1d6 per 2 caster levels
-Damage type:              Magic
-Train chance:             20% 
+  
+Damage type:              Magic  
+Train chance:             20%  
 Components:               Verbal, Somatic, Material
+  
 Material components - 60 castings:
-  1 - any type of crossbow bolt or quarrel  2 - a nugget of platinum ore
-Spell statistics: Average damage is 42.0
+  1 - any type of crossbow bolt or quarrel  2 - a nugget of platinum ore  
+Spell statistics: Average damage is 42.0  
 Item description:         Shoots a powerful bolt of force

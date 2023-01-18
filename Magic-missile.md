@@ -1,17 +1,19 @@
 ## Major arcane cantrip
 
-Attribute:                Intelligence
-Mana cost:                4.0
-Casting time:             1 round
-Spell cooldown:           None
-Targeting:                Ray that explodes on hit
-Range:                    50'
-Damage:                   3d5
+Attribute:                Intelligence  
+Mana cost:                4.0  
+Casting time:             1 round  
+Spell cooldown:           None  
+Targeting:                Ray that explodes on hit  
+Range:                    50'  
+Damage:                   3d5  
 Level bonus:              1d5 per 8 caster levels
-Damage type:              Magic
-Train chance:             20% 
+  
+Damage type:              Magic  
+Train chance:             20%  
 Components:               Verbal, Somatic, Material
+  
 Material components - 7 castings:
-  1 - a dart
-Spell statistics: Average damage is 9.0
+  1 - a dart  
+Spell statistics: Average damage is 9.0  
 Item description:         Shoots a ray of magic missiles

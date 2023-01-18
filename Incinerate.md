@@ -1,17 +1,19 @@
 ## Level 6 arcane spell
 
-Attribute:                Intelligence
-Mana cost:                25.0
-Casting time:             1 round
-Spell cooldown:           None
-Targeting:                Touch
-Range:                    5'
-Damage:                   16d6
+Attribute:                Intelligence  
+Mana cost:                25.0  
+Casting time:             1 round  
+Spell cooldown:           None  
+Targeting:                Touch  
+Range:                    5'  
+Damage:                   16d6  
 Level bonus:              2d6 per 3 caster levels
-Damage type:              Fire
-Train chance:             20% 
+  
+Damage type:              Fire  
+Train chance:             20%  
 Components:               Verbal, Somatic, Material
+  
 Material components - 150 castings:
-  1 - 2 pinches of sulfurous ash  2 - a ruby
-Spell statistics: Average damage is 56.0
+  1 - 2 pinches of sulfurous ash  2 - a ruby  
+Spell statistics: Average damage is 56.0  
 Item description:         Causes the target to suffer fire damage

@@ -1,17 +1,19 @@
 ## Level 4 celestial spell
 
-Attribute:                Higher of wisdom and charisma
-Mana cost:                15.0
-Casting time:             1 round
-Spell cooldown:           None
-Targeting:                None
-Range:                    0'
-Damage:                   12d6
+Attribute:                Higher of wisdom and charisma  
+Mana cost:                15.0  
+Casting time:             1 round  
+Spell cooldown:           None  
+Targeting:                None  
+Range:                    0'  
+Damage:                   12d6  
 Level bonus:              1d6 per 2 caster levels
-Damage type:              Celestial
-Train chance:             50% 
+  
+Damage type:              Celestial  
+Train chance:             50%  
 Components:               Verbal, Material
+  
 Material components - 70 castings:
-  1 - a nugget of silver ore  2 - a heap of sporal powder  3 - a holy symbol as a catalyst
-Spell statistics: Average damage is 42.0
+  1 - a nugget of silver ore  2 - a heap of sporal powder  3 - a holy symbol as a catalyst  
+Spell statistics: Average damage is 42.0  
 Item description:         Damages undead monsters and demons around you with celestial light

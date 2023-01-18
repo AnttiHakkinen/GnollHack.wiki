@@ -1,17 +1,19 @@
 ## Minor arcane cantrip
 
-Attribute:                Intelligence
-Mana cost:                2.0
-Casting time:             1 round
-Spell cooldown:           None
-Targeting:                One target in selected direction
-Range:                    90'
-Damage:                   2d6
+Attribute:                Intelligence  
+Mana cost:                2.0  
+Casting time:             1 round  
+Spell cooldown:           None  
+Targeting:                One target in selected direction  
+Range:                    90'  
+Damage:                   2d6  
 Level bonus:              1d6 per 12 caster levels
-Damage type:              Magic
-Train chance:             20% 
+  
+Damage type:              Magic  
+Train chance:             20%  
 Components:               Verbal, Somatic, Material
+  
 Material components - 10 castings:
-  1 - any type of arrow
-Spell statistics: Average damage is 7.0
+  1 - any type of arrow  
+Spell statistics: Average damage is 7.0  
 Item description:         Shoots a magical arrow

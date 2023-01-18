@@ -1,17 +1,19 @@
 ## Level 5 arcane spell
 
-Attribute:                Intelligence
-Mana cost:                25.0
-Casting time:             1 round
-Spell cooldown:           None
-Targeting:                Ray that explodes on hit
-Range:                    60'
-Damage:                   8d6
+Attribute:                Intelligence  
+Mana cost:                25.0  
+Casting time:             1 round  
+Spell cooldown:           None  
+Targeting:                Ray that explodes on hit  
+Range:                    60'  
+Damage:                   8d6  
 Level bonus:              1d6 per 3 caster levels
-Damage type:              Cold
-Train chance:             20% 
+  
+Damage type:              Cold  
+Train chance:             20%  
 Components:               Verbal, Somatic, Material
+  
 Material components - 30 castings:
-  1 - a nugget of iron ore
-Spell statistics: Average damage is 28.0
+  1 - a nugget of iron ore  
+Spell statistics: Average damage is 28.0  
 Item description:         Shoots a ray of cold

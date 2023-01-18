@@ -1,17 +1,19 @@
 ## Level 5 celestial spell
 
-Attribute:                Higher of wisdom and charisma
-Mana cost:                20.0
-Casting time:             1 round
-Spell cooldown:           None
-Targeting:                Ray that explodes on hit
-Range:                    90'
-Damage:                   16d6
+Attribute:                Higher of wisdom and charisma  
+Mana cost:                20.0  
+Casting time:             1 round  
+Spell cooldown:           None  
+Targeting:                Ray that explodes on hit  
+Range:                    90'  
+Damage:                   16d6  
 Level bonus:              4d6 per 3 caster levels
-Damage type:              Celestial
-Train chance:             50% 
+  
+Damage type:              Celestial  
+Train chance:             50%  
 Components:               Verbal, Material
+  
 Material components - 50 castings:
-  1 - a nugget of silver ore  2 - a feather  3 - a noncursed holy symbol as a catalyst
-Spell statistics: Average damage is 56.0
+  1 - a nugget of silver ore  2 - a feather  3 - a noncursed holy symbol as a catalyst  
+Spell statistics: Average damage is 56.0  
 Item description:         Conjures a storm of celestial energy upon target
