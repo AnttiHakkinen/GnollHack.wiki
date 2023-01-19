@@ -1,19 +1,17 @@
 ## Level 6 celestial spell
 
-Attribute:                Higher of wisdom and charisma  
-Mana cost:                25.0  
-Casting time:             1 round  
-Spell cooldown:           None  
-Targeting:                Touch  
-Range:                    5'  
-Damage:                   24d6  
-Level bonus:              1d6 per caster level
-  
-Damage type:              Celestial  
-Train chance:             20%  
-Components:               Verbal, Material
-  
-Material components - 60 castings:
-  1 - a nugget of mithril ore  
-Spell statistics: Average damage is 84.0  
-Item description:         Causes the target undead or demon to suffer celestial damage
+- **Attribute:**                Higher of wisdom and charisma  
+- **Mana cost:**                25.0  
+- **Casting time:**             1 round  
+- **Spell cooldown:**           None  
+- **Targeting:**                Touch  
+- **Range:**                    5'  
+- **Damage:**                   24d6  
+- **Level bonus:**              1d6 per caster level  
+- **Damage type:**              Celestial  
+- **Train chance:**             20%  
+### Components:               Verbal, Material
+### Material components - 60 castings:  
+ 1. a nugget of mithril ore    
+## Description:  
+Causes the target undead or demon to suffer celestial damage

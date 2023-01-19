@@ -1,18 +1,15 @@
 ## Level 4 enchantment spell
 
-Attribute:                Higher of intelligence and charisma  
-Mana cost:                60.0  
-Casting time:             1 round  
-Spell cooldown:           None  
-Targeting:                None  
+- **Attribute:**                Higher of intelligence and charisma  
+- **Mana cost:**                60.0  
+- **Casting time:**             1 round  
+- **Spell cooldown:**           None  
+- **Targeting:**                None  
 Range:                    0'  
-Damage:                   0d0  
-Level bonus:                Null
   
-Train chance:             200%  
-Components:               Verbal, Material
-  
-Material components - 1 casting:
-  1 - a fluorite stone  
-Spell statistics: Average damage is 0.0  
-Item description:         Makes a weapon rust- or burn-proof
+- **Train chance:**             200%  
+### Components:               Verbal, Material
+### Material components - 1 casting:  
+ 1. a fluorite stone    
+## Description:  
+Makes a weapon rust- or burn-proof

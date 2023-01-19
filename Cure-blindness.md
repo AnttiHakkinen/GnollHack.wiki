@@ -1,19 +1,16 @@
 ## Major healing cantrip
 
-Attribute:                Wisdom  
-Mana cost:                8.0  
-Casting time:             1 round  
-Spell cooldown:           None  
-Targeting:                One target in selected direction  
-Range:                    25'  
-Healing:                  0d0  
-Level bonus:                Null
+- **Attribute:**                Wisdom  
+- **Mana cost:**                8.0  
+- **Casting time:**             1 round  
+- **Spell cooldown:**           None  
+- **Targeting:**                One target in selected direction  
+- **Range:**                    25'  
   
-Damage type:              Healing  
-Train chance:             100%  
-Components:               Verbal, Material
-  
-Material components - 7 castings:
-  1 - a ginseng root  
-Spell statistics: Average damage is 0.0  
-Item description:         Cures blindness
+- **Damage type:**              Healing  
+- **Train chance:**             100%  
+### Components:               Verbal, Material
+### Material components - 7 castings:  
+ 1. a ginseng root    
+## Description:  
+Cures blindness

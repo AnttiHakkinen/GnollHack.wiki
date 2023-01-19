@@ -1,19 +1,17 @@
 ## Level 2 celestial spell
 
-Attribute:                Higher of wisdom and charisma  
-Mana cost:                8.0  
-Casting time:             1 round  
-Spell cooldown:           None  
-Targeting:                Touch  
-Range:                    5'  
-Damage:                   12d6  
-Level bonus:              1d6 per 2 caster levels
-  
-Damage type:              Celestial  
-Train chance:             20%  
-Components:               Verbal, Material
-  
-Material components - 60 castings:
-  1 - a nugget of silver ore  
-Spell statistics: Average damage is 42.0  
-Item description:         Causes the target undead or demon to suffer celestial damage
+- **Attribute:**                Higher of wisdom and charisma  
+- **Mana cost:**                8.0  
+- **Casting time:**             1 round  
+- **Spell cooldown:**           None  
+- **Targeting:**                Touch  
+- **Range:**                    5'  
+- **Damage:**                   12d6  
+- **Level bonus:**              1d6 per 2 caster levels  
+- **Damage type:**              Celestial  
+- **Train chance:**             20%  
+### Components:               Verbal, Material
+### Material components - 60 castings:  
+ 1. a nugget of silver ore    
+## Description:  
+Causes the target undead or demon to suffer celestial damage

@@ -1,19 +1,17 @@
 ## Level 4 arcane spell
 
-Attribute:                Intelligence  
-Mana cost:                15.0  
-Casting time:             1 round  
-Spell cooldown:           None  
-Targeting:                None  
+- **Attribute:**                Intelligence  
+- **Mana cost:**                15.0  
+- **Casting time:**             1 round  
+- **Spell cooldown:**           None  
+- **Targeting:**                None  
 Range:                    0'  
-Damage:                   6d6  
-Level bonus:              1d6 per 4 caster levels
-  
-Damage type:              Magic  
-Train chance:             50%  
-Components:               Verbal, Somatic, Material
-  
-Material components - 120 castings:
-  1 - a nugget of platinum ore  
-Spell statistics: Average damage is 21.0  
-Item description:         Damages the monsters around you with magic
+- **Damage:**                   6d6  
+- **Level bonus:**              1d6 per 4 caster levels  
+- **Damage type:**              Magic  
+- **Train chance:**             50%  
+### Components:               Verbal, Somatic, Material
+### Material components - 120 castings:  
+ 1. a nugget of platinum ore    
+## Description:  
+Damages the monsters around you with magic

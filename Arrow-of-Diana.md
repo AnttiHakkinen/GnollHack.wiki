@@ -1,19 +1,17 @@
 ## Level 6 nature spell
 
-Attribute:                Higher of wisdom and charisma  
-Mana cost:                25.0  
-Casting time:             1 round  
-Spell cooldown:           None  
-Targeting:                One target in selected direction  
-Range:                    120'  
-Damage:                   12d6  
-Level bonus:              1d6 per caster level
-  
-Damage type:              Magic  
-Train chance:             20%  
-Components:               Verbal, Material
-  
-Material components - 3 castings:
-  1 - any type of arrow  
-Spell statistics: Average damage is 42.0  
-Item description:         Shoots a magical arrow causing massive damage
+- **Attribute:**                Higher of wisdom and charisma  
+- **Mana cost:**                25.0  
+- **Casting time:**             1 round  
+- **Spell cooldown:**           None  
+- **Targeting:**                One target in selected direction  
+- **Range:**                    120'  
+- **Damage:**                   12d6  
+- **Level bonus:**              1d6 per caster level  
+- **Damage type:**              Magic  
+- **Train chance:**             20%  
+### Components:               Verbal, Material
+### Material components - 3 castings:  
+ 1. any type of arrow    
+## Description:  
+Shoots a magical arrow causing massive damage
