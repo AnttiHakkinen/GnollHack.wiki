@@ -5,7 +5,7 @@
 - **Casting time:**             1 round  
 - **Spell cooldown:**        50 rounds  
 - **Targeting:**                None  
-Range:                    0'  
+- **Range:**                     0'  
   
 - **Damage type:**              Disintegrating  
 - **Train chance:**             100%  

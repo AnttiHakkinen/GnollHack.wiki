@@ -5,7 +5,7 @@
 - **Casting time:**             0 rounds  
 - **Spell cooldown:**        2 rounds  
 - **Targeting:**                One target in selected direction  
-Range:                    0'  
+- **Range:**                     0'  
 - **Damage:**                   6d6  
   
 - **Damage type:**              Healing  

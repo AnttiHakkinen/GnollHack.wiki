@@ -5,7 +5,7 @@
 - **Casting time:**             1 round  
 - **Spell cooldown:**           None  
 - **Targeting:**                Targeting skill was <=0, not applicable  
-Range:                    0'  
+- **Range:**                     0'  
   
 - **Damage type:**              Physical  
 - **Train chance:**             0%  

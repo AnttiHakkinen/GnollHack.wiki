@@ -5,7 +5,7 @@
 - **Casting time:**             1 round  
 - **Spell cooldown:**           None  
 - **Targeting:**                None  
-Range:                    0'  
+- **Range:**                     0'  
 - **Damage:**                   32d6  
 - **Level bonus:**              4d6 per 3 caster levels  
 - **Damage type:**              Celestial  

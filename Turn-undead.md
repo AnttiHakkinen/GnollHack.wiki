@@ -5,7 +5,7 @@
 - **Casting time:**             1 round  
 - **Spell cooldown:**        5 rounds  
 - **Targeting:**                One target in selected direction  
-Range:                    0'  
+- **Range:**                     0'  
   
 - **Damage type:**              Celestial  
 - **Train chance:**             100%  

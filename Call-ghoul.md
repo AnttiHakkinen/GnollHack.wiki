@@ -5,7 +5,7 @@
 - **Casting time:**             1 round  
 - **Spell cooldown:**        180 rounds  
 - **Targeting:**                None  
-Range:                    0'  
+- **Range:**                     0'  
   
 - **Train chance:**             100%  
 ### Components:               Verbal, Material

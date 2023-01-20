@@ -5,7 +5,7 @@
 - **Casting time:**             1 round  
 - **Spell cooldown:**           None  
 - **Targeting:**                None  
-Range:                    0'  
+- **Range:**                     0'  
 - **Damage:**                   6d6  
 - **Level bonus:**              1d6 per 4 caster levels  
 - **Damage type:**              Magic  
