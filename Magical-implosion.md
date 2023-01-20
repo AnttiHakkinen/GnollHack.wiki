@@ -12,6 +12,6 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 140 castings:  
- 1. a nugget of platinum ore    
+1. a nugget of platinum ore  
 ## Description:  
 Creates a magical implosion at the target

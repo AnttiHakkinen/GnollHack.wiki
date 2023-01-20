@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 10 castings:  
- 1. an amber stone    
+1. an amber stone  
 ## Description:  
 Creates a permanent random monster

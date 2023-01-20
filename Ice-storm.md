@@ -12,6 +12,7 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 70 castings:  
- 1. a nugget of iron ore   2. a feather    
+1. a nugget of iron ore  
+2. a feather  
 ## Description:  
 Conjures a storm of cold

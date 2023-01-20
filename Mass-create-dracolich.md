@@ -10,6 +10,8 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. a black opal   2. 2 human skulls   3. 2 mandrake roots    
+1. a black opal  
+2. 2 human skulls  
+3. 2 mandrake roots  
 ## Description:  
 Raises dragon corpses into permanent dracoliches or elder dracoliches

@@ -12,6 +12,8 @@
 - **Train chance:**             50%  
 ### Components:               Verbal, Material
 ### Material components - 40 castings:  
- 1. a nugget of mithril ore   2. a feather   3. a noncursed holy symbol as a catalyst    
+1. a nugget of mithril ore  
+2. a feather  
+3. a noncursed holy symbol as a catalyst  
 ## Description:  
 Conjures a great storm of celestial energy upon target

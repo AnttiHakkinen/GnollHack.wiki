@@ -10,6 +10,6 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 6 castings:  
- 1. a mandrake root    
+1. a mandrake root  
 ## Description:  
 Takes the control of target undead creature for a duration

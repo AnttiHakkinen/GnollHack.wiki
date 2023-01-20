@@ -12,6 +12,6 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 30 castings:  
- 1. a nugget of iron ore    
+1. a nugget of iron ore  
 ## Description:  
 Shoots a ray of cold

@@ -11,6 +11,7 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 10 castings:  
- 1. a clump of bat guano   2. a heap of sporal powder    
+1. a clump of bat guano  
+2. a heap of sporal powder  
 ## Description:  
 Slows down monsters with 15' radius

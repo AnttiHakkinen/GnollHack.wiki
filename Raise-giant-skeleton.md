@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             200%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. 2 bones    
+1. 2 bones  
 ## Description:  
 Summons a permanent giant skeleton

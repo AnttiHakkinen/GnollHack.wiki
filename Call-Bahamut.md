@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. 3 noncursed diamonds   2. 6 noncursed nuggets of platinum ore    
+1. 3 noncursed diamonds  
+2. 6 noncursed nuggets of platinum ore  
 ## Description:  
 Calls the Platinum Dragon from its heavenly abode

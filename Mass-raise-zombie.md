@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 4 castings:  
- 1. a clump of bat guano   2. a heap of sporal powder    
+1. a clump of bat guano  
+2. a heap of sporal powder  
 ## Description:  
 Raises zombifiable corpses into permanent zombies

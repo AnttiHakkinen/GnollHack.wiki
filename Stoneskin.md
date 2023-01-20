@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 20 castings:  
- 1. 8 stone pebbles   2. a nugget of adamantium ore    
+1. 8 stone pebbles  
+2. a nugget of adamantium ore  
 ## Description:  
 Gives -18 bonus to AC and +6 to MC

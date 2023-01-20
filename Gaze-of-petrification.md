@@ -11,6 +11,8 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 3 castings:  
- 1. Any cockatrice-like corpse   2. 3 clumps of bat guano   3. an emerald    
+1. Any cockatrice-like corpse  
+2. 3 clumps of bat guano  
+3. an emerald  
 ## Description:  
 Petrifies the target instantly

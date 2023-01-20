@@ -10,6 +10,6 @@
 - **Train chance:**             50%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 7 castings:  
- 1. a piece of wood    
+1. a piece of wood  
 ## Description:  
 Opens the target door

@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 7 castings:  
- 1. a worthless piece of blue glass    
+1. a worthless piece of blue glass  
 ## Description:  
 Teleports the caster to a random location on the level

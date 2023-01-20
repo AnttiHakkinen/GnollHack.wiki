@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. 3 clumps of bat guano   2. a nugget of iron ore    
+1. 3 clumps of bat guano  
+2. a nugget of iron ore  
 ## Description:  
 Summons a permanent gargantuan beetle

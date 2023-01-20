@@ -12,6 +12,6 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 7 castings:  
- 1. any type of crossbow bolt or quarrel    
+1. any type of crossbow bolt or quarrel  
 ## Description:  
 Shoots a bolt of force

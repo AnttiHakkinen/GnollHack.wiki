@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 5 castings:  
- 1. a clump of bat guano   2. a corpse    
+1. a clump of bat guano  
+2. a corpse  
 ## Description:  
 Summons 2d4 ghouls for a duration

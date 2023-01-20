@@ -10,6 +10,7 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 2 castings:  
- 1. a thread of spider silk   2. a clump of bat guano    
+1. a thread of spider silk  
+2. a clump of bat guano  
 ## Description:  
 Makes a giant or ettin corpse into a permanent mummy

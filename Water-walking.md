@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 8 castings:  
- 1. a feather    
+1. a feather  
 ## Description:  
 Makes the caster able to walk on water

@@ -12,6 +12,6 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 10 castings:  
- 1. any type of arrow    
+1. any type of arrow  
 ## Description:  
 Shoots a magical arrow

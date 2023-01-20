@@ -12,6 +12,6 @@ Range:                    0'
 - **Train chance:**             50%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 120 castings:  
- 1. a nugget of platinum ore    
+1. a nugget of platinum ore  
 ## Description:  
 Damages the monsters around you with magic

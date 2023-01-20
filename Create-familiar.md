@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 1 casting:  
- 1. a thread of spider silk    
+1. a thread of spider silk  
 ## Description:  
 Creates a permanent tame monster

@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 5 castings:  
- 1. a nugget of iron ore    
+1. a nugget of iron ore  
 ## Description:  
 Grants immunity to lightning attacks

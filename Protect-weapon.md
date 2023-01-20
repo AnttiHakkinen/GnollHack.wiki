@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             200%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. a fluorite stone    
+1. a fluorite stone  
 ## Description:  
 Makes a weapon rust- or burn-proof

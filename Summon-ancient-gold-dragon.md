@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. 2 noncursed diamonds   2. 2 noncursed nuggets of gold ore    
+1. 2 noncursed diamonds  
+2. 2 noncursed nuggets of gold ore  
 ## Description:  
 Summons a permanent ancient gold dragon

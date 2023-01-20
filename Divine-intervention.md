@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. a noncursed pearl   2. a noncursed opal    
+1. a noncursed pearl  
+2. a noncursed opal  
 ## Description:  
 The life of the caster will be saved

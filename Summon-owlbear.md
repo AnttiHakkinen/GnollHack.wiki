@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. 2 pieces of wood   2. 2 feathers    
+1. 2 pieces of wood  
+2. 2 feathers  
 ## Description:  
 Summons a permanent owlbear

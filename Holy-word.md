@@ -10,6 +10,5 @@ Range:                    0'
 - **Damage type:**              Celestial  
 - **Train chance:**             100%  
 ### Components:               Verbal
-### No material components    
-## Description:  
+### No material components  ## Description:  
 Stuns, blinds, and kills nearby enemies

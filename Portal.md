@@ -10,6 +10,8 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 5 castings:  
- 1. a turquoise stone   2. a worthless piece of blue glass   3. a thread of spider silk    
+1. a turquoise stone  
+2. a worthless piece of blue glass  
+3. a thread of spider silk  
 ## Description:  
 Teleports the caster to the chosen, previously visited branch of the dungeon

@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 5 castings:  
- 1. an oracular toadstool   2. a heap of sporal powder    
+1. an oracular toadstool  
+2. a heap of sporal powder  
 ## Description:  
 Charms adjacent monsters for a duration

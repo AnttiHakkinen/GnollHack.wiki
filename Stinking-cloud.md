@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 8 castings:  
- 1. a clump of bat guano    
+1. a clump of bat guano  
 ## Description:  
 Conjures a stinking cloud

@@ -11,6 +11,6 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 10 castings:  
- 1. a mandrake root    
+1. a mandrake root  
 ## Description:  
 Shoots a sleep ray

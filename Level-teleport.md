@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 6 castings:  
- 1. a turquoise stone    
+1. a turquoise stone  
 ## Description:  
 Teleports the caster to another level

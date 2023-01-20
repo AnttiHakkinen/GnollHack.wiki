@@ -11,6 +11,7 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 3 castings:  
- 1. a death cap   2. a human skull    
+1. a death cap  
+2. a human skull  
 ## Description:  
 Kills the targets in the area of effect

@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             200%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. a piece of wood    
+1. a piece of wood  
 ## Description:  
 Summons a permanent cobra

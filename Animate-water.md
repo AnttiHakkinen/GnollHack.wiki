@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 2 castings:  
- 1. a potion of water    
+1. a potion of water  
 ## Description:  
 Summons a permanent water elemental

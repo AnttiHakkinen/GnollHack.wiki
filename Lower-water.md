@@ -11,6 +11,6 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 15 castings:  
- 1. an aquamarine stone    
+1. an aquamarine stone  
 ## Description:  
 Evaporates water

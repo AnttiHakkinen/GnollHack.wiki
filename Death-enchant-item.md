@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 2 castings:  
- 1. a death cap    
+1. a death cap  
 ## Description:  
 Death-enchants one suitable item

@@ -12,6 +12,7 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 50 castings:  
- 1. a nugget of mithril ore   2. a holy symbol as a catalyst    
+1. a nugget of mithril ore  
+2. a holy symbol as a catalyst  
 ## Description:  
 Causes damage to demons and undead

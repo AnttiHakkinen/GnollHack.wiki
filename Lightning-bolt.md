@@ -12,6 +12,6 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 50 castings:  
- 1. a nugget of copper ore    
+1. a nugget of copper ore  
 ## Description:  
 Shoots a ray of lightning

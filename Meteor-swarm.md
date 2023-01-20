@@ -12,6 +12,7 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 50 castings:  
- 1. 4 stone pebbles   2. 2 pinches of sulfurous ash    
+1. 4 stone pebbles  
+2. 2 pinches of sulfurous ash  
 ## Description:  
 Shoots 4 exploding meteors

@@ -12,6 +12,8 @@ Range:                    0'
 - **Train chance:**             50%  
 ### Components:               Verbal, Material
 ### Material components - 70 castings:  
- 1. a nugget of silver ore   2. a heap of sporal powder   3. a holy symbol as a catalyst    
+1. a nugget of silver ore  
+2. a heap of sporal powder  
+3. a holy symbol as a catalyst  
 ## Description:  
 Damages undead monsters and demons around you with celestial light

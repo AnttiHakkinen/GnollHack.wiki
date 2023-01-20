@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. a clump of bat guano    
+1. a clump of bat guano  
 ## Description:  
 The caster can sense all monsters on the level for a duration

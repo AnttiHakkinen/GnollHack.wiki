@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 15 castings:  
- 1. a nugget of adamantium ore    
+1. a nugget of adamantium ore  
 ## Description:  
 Raises the caster's strength to 25

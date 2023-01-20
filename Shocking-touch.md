@@ -12,6 +12,6 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 50 castings:  
- 1. a nugget of copper ore    
+1. a nugget of copper ore  
 ## Description:  
 Causes the target to be jolted with electricity

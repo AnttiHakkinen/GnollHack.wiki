@@ -10,6 +10,5 @@ Range:                    0'
 - **Damage type:**              Physical  
 - **Train chance:**             7%  
 ### Components:               Verbal, Somatic
-### No material components    
-## Description:  
+### No material components  ## Description:  
 (null)

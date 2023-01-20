@@ -11,6 +11,6 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 20 castings:  
- 1. a pinch of sulfurous ash    
+1. a pinch of sulfurous ash  
 ## Description:  
 Projects a 3x3 fiery pillar of fire at target location

@@ -10,6 +10,7 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 2 castings:  
- 1. Any cockatrice-like corpse   2. 2 clumps of bat guano    
+1. Any cockatrice-like corpse  
+2. 2 clumps of bat guano  
 ## Description:  
 Shoots a ray that causes petrification over a few rounds

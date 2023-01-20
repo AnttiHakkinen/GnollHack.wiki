@@ -10,6 +10,8 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 2 castings:  
- 1. an oracular toadstool   2. a sprig of wolfsbane   3. 2 heaps of sporal powder    
+1. an oracular toadstool  
+2. a sprig of wolfsbane  
+3. 2 heaps of sporal powder  
 ## Description:  
 Charms nearby monsters permanently

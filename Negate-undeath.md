@@ -12,6 +12,7 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 4 castings:  
- 1. a noncursed clove of garlic   2. a noncursed holy symbol as a catalyst    
+1. a noncursed clove of garlic  
+2. a noncursed holy symbol as a catalyst  
 ## Description:  
 Destroys the target undead

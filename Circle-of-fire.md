@@ -12,6 +12,7 @@ Range:                    0'
 - **Train chance:**             50%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 90 castings:  
- 1. a pinch of sulfurous ash   2. a heap of sporal powder    
+1. a pinch of sulfurous ash  
+2. a heap of sporal powder  
 ## Description:  
 Damages the monsters around you with fire

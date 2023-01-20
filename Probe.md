@@ -10,6 +10,6 @@
 - **Train chance:**             5%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. 80 gold pieces    
+1. 80 gold pieces  
 ## Description:  
 Displays monsters' and items' statistics

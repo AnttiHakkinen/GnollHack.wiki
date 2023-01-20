@@ -12,6 +12,6 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 12 castings:  
- 1. a ginseng root    
+1. a ginseng root  
 ## Description:  
 Heals a target for 6d6 hit points

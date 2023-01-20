@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. a nugget of iron ore    
+1. a nugget of iron ore  
 ## Description:  
 Summons a permanent winter wolf

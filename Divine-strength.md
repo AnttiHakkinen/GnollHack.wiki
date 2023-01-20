@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. 2 clay pebbles    
+1. 2 clay pebbles  
 ## Description:  
 Raises the caster's strength to 25

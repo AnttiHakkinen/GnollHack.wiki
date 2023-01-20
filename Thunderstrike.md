@@ -12,6 +12,7 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 100 castings:  
- 1. 2 nuggets of copper ore   2. a turquoise stone    
+1. 2 nuggets of copper ore  
+2. a turquoise stone  
 ## Description:  
 Shoots a great ray of lightning

@@ -12,6 +12,6 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Material
 ### Material components - 60 castings:  
- 1. a nugget of silver ore    
+1. a nugget of silver ore  
 ## Description:  
 Causes the target undead or demon to suffer celestial damage

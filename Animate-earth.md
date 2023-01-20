@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 1 casting:  
- 1. 4 stone pebbles    
+1. 4 stone pebbles  
 ## Description:  
 Summons a permanent earth elemental

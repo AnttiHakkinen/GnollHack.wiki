@@ -11,6 +11,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 10 castings:  
- 1. a clove of garlic    
+1. a clove of garlic  
 ## Description:  
 Makes damages undead creatures and makes them flee

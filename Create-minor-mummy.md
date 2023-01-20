@@ -10,6 +10,6 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 5 castings:  
- 1. a thread of spider silk    
+1. a thread of spider silk  
 ## Description:  
 Makes a mummifiable non-giant corpse into a permanent mummy

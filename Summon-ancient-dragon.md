@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 1 casting:  
- 1. 2 nuggets of mithril ore    
+1. 2 nuggets of mithril ore  
 ## Description:  
 Summons a permanent ancient dragon of random color

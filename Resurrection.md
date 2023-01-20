@@ -10,6 +10,8 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. a noncursed clove of garlic   2. a noncursed ginseng root   3. a noncursed holy symbol as a catalyst    
+1. a noncursed clove of garlic  
+2. a noncursed ginseng root  
+3. a noncursed holy symbol as a catalyst  
 ## Description:  
 Brings the target corpse back to life

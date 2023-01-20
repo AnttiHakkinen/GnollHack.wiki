@@ -12,6 +12,6 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 60 castings:  
- 1. a nugget of platinum ore    
+1. a nugget of platinum ore  
 ## Description:  
 Shoots a massive ray of magic missiles

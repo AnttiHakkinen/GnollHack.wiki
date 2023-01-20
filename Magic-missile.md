@@ -12,6 +12,6 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 7 castings:  
- 1. a dart    
+1. a dart  
 ## Description:  
 Shoots a ray of magic missiles

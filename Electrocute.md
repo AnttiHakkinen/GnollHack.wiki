@@ -12,6 +12,7 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 130 castings:  
- 1. 2 nuggets of copper ore   2. a turquoise stone    
+1. 2 nuggets of copper ore  
+2. a turquoise stone  
 ## Description:  
 Causes the target to be jolted with electricity

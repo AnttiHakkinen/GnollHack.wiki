@@ -10,6 +10,5 @@
 - **Damage type:**              Blinding  
 - **Train chance:**             5%  
 ### Components:               Verbal
-### No material components    
-## Description:  
+### No material components  ## Description:  
 Blinds the target

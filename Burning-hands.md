@@ -12,6 +12,6 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 100 castings:  
- 1. a pinch of sulfurous ash    
+1. a pinch of sulfurous ash  
 ## Description:  
 Causes the target to suffer fire damage

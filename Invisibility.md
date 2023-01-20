@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 5 castings:  
- 1. a worthless piece of black glass    
+1. a worthless piece of black glass  
 ## Description:  
 The caster becomes invisible

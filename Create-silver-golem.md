@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 1 casting:  
- 1. 5 nuggets of silver ore    
+1. 5 nuggets of silver ore  
 ## Description:  
 Creates a permanent silver golem

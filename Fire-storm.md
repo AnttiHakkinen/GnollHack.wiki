@@ -12,6 +12,8 @@
 - **Train chance:**             50%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 60 castings:  
- 1. a pinch of sulfurous ash   2. a piece of wood   3. a feather    
+1. a pinch of sulfurous ash  
+2. a piece of wood  
+3. a feather  
 ## Description:  
 Conjures a storm of fire

@@ -12,6 +12,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 40 castings:  
- 1. a mandrake root    
+1. a mandrake root  
 ## Description:  
 Heals a target undead for 6d6 hit points

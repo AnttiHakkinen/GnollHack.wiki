@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 2 castings:  
- 1. 3 clumps of bat guano    
+1. 3 clumps of bat guano  
 ## Description:  
 Immunity to petrification attacks

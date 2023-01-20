@@ -10,6 +10,6 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 5 castings:  
- 1. a bone    
+1. a bone  
 ## Description:  
 Raises a zombifiable non-giant corpse into a permanent zombie

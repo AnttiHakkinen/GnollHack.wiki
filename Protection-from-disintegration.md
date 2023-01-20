@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 4 castings:  
- 1. a nugget of adamantium ore    
+1. a nugget of adamantium ore  
 ## Description:  
 Grants immunity to disintegration

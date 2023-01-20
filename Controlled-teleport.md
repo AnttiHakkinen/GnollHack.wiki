@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 6 castings:  
- 1. a worthless piece of blue glass   2. a thread of spider silk    
+1. a worthless piece of blue glass  
+2. a thread of spider silk  
 ## Description:  
 Teleports the caster to the chosen location on the level

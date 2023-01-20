@@ -12,6 +12,7 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 100 castings:  
- 1. a pinch of sulfurous ash   2. a piece of wood    
+1. a pinch of sulfurous ash  
+2. a piece of wood  
 ## Description:  
 Shoots an exploding fireball

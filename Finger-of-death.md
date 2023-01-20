@@ -11,6 +11,6 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 2 castings:  
- 1. a death cap    
+1. a death cap  
 ## Description:  
 Shoots a death ray

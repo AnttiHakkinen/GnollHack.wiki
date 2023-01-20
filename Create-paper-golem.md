@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 5 castings:  
- 1. a scroll of blank paper    
+1. a scroll of blank paper  
 ## Description:  
 Creates a permanent paper golem

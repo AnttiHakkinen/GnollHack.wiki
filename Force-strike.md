@@ -12,6 +12,7 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 60 castings:  
- 1. any type of crossbow bolt or quarrel   2. a nugget of platinum ore    
+1. any type of crossbow bolt or quarrel  
+2. a nugget of platinum ore  
 ## Description:  
 Shoots a powerful bolt of force

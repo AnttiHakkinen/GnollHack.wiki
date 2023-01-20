@@ -10,6 +10,5 @@
 - **Damage type:**              Deadly  
 - **Train chance:**             10%  
 ### Components:               Verbal
-### No material components    
-## Description:  
+### No material components  ## Description:  
 Kills the target

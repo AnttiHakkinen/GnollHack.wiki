@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 1 casting:  
- 1. an agate stone    
+1. an agate stone  
 ## Description:  
 Creates a permanent gemstone golem

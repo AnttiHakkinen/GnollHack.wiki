@@ -12,6 +12,7 @@
 - **Train chance:**             50%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 40 castings:  
- 1. a nugget of copper ore   2. a feather    
+1. a nugget of copper ore  
+2. a feather  
 ## Description:  
 Conjures a storm of lightning

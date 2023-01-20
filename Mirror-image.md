@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 35 castings:  
- 1. a worthless piece of white glass    
+1. a worthless piece of white glass  
 ## Description:  
 A displaced mirror image appears beside the caster

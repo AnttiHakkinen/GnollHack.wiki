@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. 4 feathers   2. 4 heaps of sporal powder    
+1. 4 feathers  
+2. 4 heaps of sporal powder  
 ## Description:  
 Summons a permanent roc

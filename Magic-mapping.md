@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 3 castings:  
- 1. a jacinth stone    
+1. a jacinth stone  
 ## Description:  
 The caster gains the knowledge of the map of the level

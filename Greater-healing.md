@@ -12,6 +12,6 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 10 castings:  
- 1. a healing mushroom    
+1. a healing mushroom  
 ## Description:  
 Heals a target for 24d6 hit points

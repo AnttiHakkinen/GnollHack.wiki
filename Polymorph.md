@@ -10,6 +10,6 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 12 castings:  
- 1. chameleon corpse    
+1. chameleon corpse  
 ## Description:  
 Polymorphs monsters and items into something else

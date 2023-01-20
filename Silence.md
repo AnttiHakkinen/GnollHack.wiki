@@ -10,6 +10,6 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 5 castings:  
- 1. a mandrake root    
+1. a mandrake root  
 ## Description:  
 Prohibits the target from making noises and casting spells

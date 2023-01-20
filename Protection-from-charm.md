@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 3 castings:  
- 1. a mandrake root    
+1. a mandrake root  
 ## Description:  
 Grants immunity to charm

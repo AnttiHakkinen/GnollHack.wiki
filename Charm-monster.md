@@ -10,6 +10,6 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 10 castings:  
- 1. an oracular toadstool    
+1. an oracular toadstool  
 ## Description:  
 Charms a monster for a duration

@@ -10,6 +10,9 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. 2 feathers   2. a stone pebble   3. a clump of bat guano   4. a jet stone    
+1. 2 feathers  
+2. a stone pebble  
+3. a clump of bat guano  
+4. a jet stone  
 ## Description:  
 Summons a permanent giant cockatrice

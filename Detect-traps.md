@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 2 castings:  
- 1. a chrysoberyl stone    
+1. a chrysoberyl stone  
 ## Description:  
 The caster gains the knowledge of traps on the level

@@ -10,6 +10,8 @@ Range:                    0'
 - **Train chance:**             200%  
 ### Components:               Verbal, Material
 ### Material components - 2 castings:  
- 1. 2 bones   2. a human skull   3. a jet stone    
+1. 2 bones  
+2. a human skull  
+3. a jet stone  
 ## Description:  
 Summons a permanent skeleton lord

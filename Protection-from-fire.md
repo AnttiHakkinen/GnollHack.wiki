@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 4 castings:  
- 1. a clump of bat guano    
+1. a clump of bat guano  
 ## Description:  
 Grants immunity to fire attacks

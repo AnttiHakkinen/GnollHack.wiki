@@ -10,6 +10,6 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 4 castings:  
- 1. a nugget of orichalcum ore    
+1. a nugget of orichalcum ore  
 ## Description:  
 Cuts magic resistance of the target to 0% and gives -20 to ability saving throws

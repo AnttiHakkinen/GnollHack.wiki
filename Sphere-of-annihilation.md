@@ -11,6 +11,8 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 5 castings:  
- 1. a noncursed black pearl   2. a noncursed obsidian stone   3. a noncursed heap of sporal powder    
+1. a noncursed black pearl  
+2. a noncursed obsidian stone  
+3. a noncursed heap of sporal powder  
 ## Description:  
 Disintegrates everything around you

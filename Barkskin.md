@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 10 castings:  
- 1. a piece of wood   2. 3 clay pebbles    
+1. a piece of wood  
+2. 3 clay pebbles  
 ## Description:  
 Gives -12 bonus to AC and +4 to MC

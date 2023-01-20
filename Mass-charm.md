@@ -10,6 +10,7 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 3 castings:  
- 1. an oracular toadstool   2. 2 heaps of sporal powder    
+1. an oracular toadstool  
+2. 2 heaps of sporal powder  
 ## Description:  
 Charms nearby monsters for a duration

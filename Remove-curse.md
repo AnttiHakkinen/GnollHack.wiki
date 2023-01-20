@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 2 castings:  
- 1. a noncursed opal    
+1. a noncursed opal  
 ## Description:  
 Removes curse from an item

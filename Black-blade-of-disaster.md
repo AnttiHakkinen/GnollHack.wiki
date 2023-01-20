@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 3 castings:  
- 1. a noncursed black pearl   2. a noncursed obsidian stone    
+1. a noncursed black pearl  
+2. a noncursed obsidian stone  
 ## Description:  
 Summons a blade that disintegrates targets on hit

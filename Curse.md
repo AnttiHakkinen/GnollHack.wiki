@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 3 castings:  
- 1. an obsidian stone   2. a holy symbol as a catalyst    
+1. an obsidian stone  
+2. a holy symbol as a catalyst  
 ## Description:  
 Curses one object

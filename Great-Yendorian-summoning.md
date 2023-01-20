@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 1 casting:  
- 1. 2 amber stones    
+1. 2 amber stones  
 ## Description:  
 Summons 1d2 permanent nasties

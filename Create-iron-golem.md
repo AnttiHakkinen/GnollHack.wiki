@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 1 casting:  
- 1. 3 nuggets of iron ore    
+1. 3 nuggets of iron ore  
 ## Description:  
 Creates a permanent iron golem

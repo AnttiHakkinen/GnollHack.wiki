@@ -12,6 +12,7 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 5 castings:  
- 1. a ginseng root   2. a healing mushroom    
+1. a ginseng root  
+2. a healing mushroom  
 ## Description:  
 Heals a target for 36d6 hit points

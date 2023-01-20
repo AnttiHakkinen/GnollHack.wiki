@@ -12,6 +12,7 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 12 castings:  
- 1. a ginseng root   2. a heap of sporal powder    
+1. a ginseng root  
+2. a heap of sporal powder  
 ## Description:  
 Heals a target for 12d6 hit points

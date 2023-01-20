@@ -10,6 +10,6 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 2 castings:  
- 1. Any cockatrice-like corpse    
+1. Any cockatrice-like corpse  
 ## Description:  
 Petrifies the target over a few rounds

@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 1 casting:  
- 1. 3 dilithium crystals    
+1. 3 dilithium crystals  
 ## Description:  
 Summons a permanent hierarch modron

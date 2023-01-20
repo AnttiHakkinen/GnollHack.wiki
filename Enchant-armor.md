@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             300%  
 ### Components:               Verbal, Material
 ### Material components - 2 castings:  
- 1. a jasper stone    
+1. a jasper stone  
 ## Description:  
 Increases the enchantment on a piece of armor

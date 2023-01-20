@@ -10,6 +10,9 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 1 casting:  
- 1. a noncursed diamond   2. a noncursed ruby   3. a noncursed emerald   4. a noncursed sapphire    
+1. a noncursed diamond  
+2. a noncursed ruby  
+3. a noncursed emerald  
+4. a noncursed sapphire  
 ## Description:  
 The caster can wish for an object

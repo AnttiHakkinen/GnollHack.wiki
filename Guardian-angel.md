@@ -11,6 +11,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. a noncursed opal    
+1. a noncursed opal  
 ## Description:  
 Summons a permanent angel

@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 2 castings:  
- 1. a clump of bat guano or a heap of sporal powder    
+1. a clump of bat guano or a heap of sporal powder  
 ## Description:  
 Creates a food ration

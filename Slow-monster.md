@@ -11,6 +11,6 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 10 castings:  
- 1. a clump of bat guano    
+1. a clump of bat guano  
 ## Description:  
 Slows down the target

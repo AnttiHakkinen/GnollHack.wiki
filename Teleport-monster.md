@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 8 castings:  
- 1. a worthless piece of blue glass   2. a heap of sporal powder    
+1. a worthless piece of blue glass  
+2. a heap of sporal powder  
 ## Description:  
 Teleports the target to a random location on the level

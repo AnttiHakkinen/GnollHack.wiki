@@ -11,6 +11,8 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. 2 noncursed black pearls   2. 2 noncursed death caps   3. a noncursed death-magical bone dagger as a catalyst    
+1. 2 noncursed black pearls  
+2. 2 noncursed death caps  
+3. a noncursed death-magical bone dagger as a catalyst  
 ## Description:  
 Kills all creatures on the level

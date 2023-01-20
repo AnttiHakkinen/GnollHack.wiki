@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             300%  
 ### Components:               Verbal, Material
 ### Material components - 2 castings:  
- 1. a garnet stone    
+1. a garnet stone  
 ## Description:  
 Increases the enchantment on a weapon

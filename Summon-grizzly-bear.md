@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 2 castings:  
- 1. a nugget of adamantium ore   2. a bone    
+1. a nugget of adamantium ore  
+2. a bone  
 ## Description:  
 Summons a permanent grizzly bear

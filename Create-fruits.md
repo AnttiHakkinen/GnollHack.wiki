@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 3 castings:  
- 1. a piece of wood   2. a heap of sporal powder    
+1. a piece of wood  
+2. a heap of sporal powder  
 ## Description:  
 Creates a random fruit

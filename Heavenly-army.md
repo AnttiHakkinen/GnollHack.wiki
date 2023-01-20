@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 1 casting:  
- 1. 3 noncursed opals    
+1. 3 noncursed opals  
 ## Description:  
 Summons 2d4 angelic beings for a duration

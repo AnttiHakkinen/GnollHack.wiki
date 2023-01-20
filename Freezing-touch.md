@@ -12,6 +12,6 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Somatic, Material
 ### Material components - 40 castings:  
- 1. a nugget of iron ore    
+1. a nugget of iron ore  
 ## Description:  
 Causes the target to suffer cold damage

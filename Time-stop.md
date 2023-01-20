@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 4 castings:  
- 1. a noncursed citrine stone    
+1. a noncursed citrine stone  
 ## Description:  
 Stops the flow of time, except for the caster

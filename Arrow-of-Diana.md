@@ -12,6 +12,6 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Material
 ### Material components - 3 castings:  
- 1. any type of arrow    
+1. any type of arrow  
 ## Description:  
 Shoots a magical arrow causing massive damage

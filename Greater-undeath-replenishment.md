@@ -12,6 +12,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 40 castings:  
- 1. a mandrake root   2. a heap of sporal powder    
+1. a mandrake root  
+2. a heap of sporal powder  
 ## Description:  
 Heals a target undead for 12d6 hit points

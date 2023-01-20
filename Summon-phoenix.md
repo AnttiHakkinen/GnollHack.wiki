@@ -10,6 +10,8 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 2 castings:  
- 1. a noncursed ruby   2. 2 noncursed feathers   3. 2 noncursed pinches of sulfurous ash    
+1. a noncursed ruby  
+2. 2 noncursed feathers  
+3. 2 noncursed pinches of sulfurous ash  
 ## Description:  
 Summons a permanent phoenix

@@ -10,6 +10,7 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 10 castings:  
- 1. a feather   2. a heap of sporal powder    
+1. a feather  
+2. a heap of sporal powder  
 ## Description:  
 Increases the speed of the target

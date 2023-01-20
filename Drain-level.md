@@ -11,6 +11,6 @@
 - **Train chance:**             20%  
 ### Components:               Verbal, Material
 ### Material components - 100 castings:  
- 1. a human skull    
+1. a human skull  
 ## Description:  
 Drains one experience level from the target

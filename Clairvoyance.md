@@ -10,6 +10,6 @@ Range:                    0'
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 4 castings:  
- 1. a heap of sporal powder    
+1. a heap of sporal powder  
 ## Description:  
 Grants clairvoyance

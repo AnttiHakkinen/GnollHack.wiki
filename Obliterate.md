@@ -11,6 +11,6 @@
 - **Train chance:**             100%  
 ### Components:               Verbal, Material
 ### Material components - 4 castings:  
- 1. a black pearl    
+1. a black pearl  
 ## Description:  
 Disintegrates a hostile target
