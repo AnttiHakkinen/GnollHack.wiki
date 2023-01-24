@@ -9,7 +9,7 @@
   
 - **Damage type:**              Death-causing  
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 1 casting:  
 1. 2 noncursed black pearls  
 2. 2 noncursed death caps  
