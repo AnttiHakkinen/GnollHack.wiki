@@ -10,7 +10,7 @@
 - **Level bonus:**              1d10 per 4 caster levels  
 - **Damage type:**              Magic  
 - **Train chance:**             20%  
-### Components:               Verbal, Somatic, Material
+### Components:               Verbal, Somatic, Material  
 ### Material components - 60 castings:  
 1. a nugget of platinum ore  
 ## Description:  

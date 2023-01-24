@@ -10,7 +10,7 @@
   
 - **Damage type:**              Celestial  
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 4 castings:  
 1. a noncursed clove of garlic  
 2. a noncursed holy symbol as a catalyst  

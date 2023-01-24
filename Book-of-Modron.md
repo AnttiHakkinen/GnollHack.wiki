@@ -9,6 +9,7 @@
   
 - **Damage type:**              Physical  
 - **Train chance:**             0%  
-### Components:               Verbal, Somatic
-### No material components  ## Description:  
+### Components:               Verbal, Somatic  
+### No material components  
+## Description:  
 (null)

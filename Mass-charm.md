@@ -8,7 +8,7 @@
 - **Range:**                    50'  
   
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 3 castings:  
 1. an oracular toadstool  
 2. 2 heaps of sporal powder  

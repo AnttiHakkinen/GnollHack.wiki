@@ -9,7 +9,7 @@
   
 - **Damage type:**              Celestial  
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 1 casting:  
 1. a noncursed opal  
 ## Description:  

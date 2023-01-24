@@ -8,7 +8,7 @@
 - **Range:**                     0'  
   
 - **Train chance:**             200%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 1 casting:  
 1. 3 pieces of wood  
 2. a thread of spider silk  

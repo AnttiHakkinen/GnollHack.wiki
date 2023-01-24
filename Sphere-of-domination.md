@@ -8,7 +8,7 @@
 - **Range:**                     0'  
   
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 4 castings:  
 1. an oracular toadstool  
 2. a sprig of wolfsbane  

@@ -9,7 +9,7 @@
   
 - **Damage type:**              Petrifying  
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 3 castings:  
 1. Any cockatrice-like corpse  
 2. 3 clumps of bat guano  

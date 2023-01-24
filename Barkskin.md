@@ -8,7 +8,7 @@
 - **Range:**                     0'  
   
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 10 castings:  
 1. a piece of wood  
 2. 3 clay pebbles  

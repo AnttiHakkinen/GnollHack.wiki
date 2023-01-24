@@ -10,7 +10,7 @@
 - **Level bonus:**              2d6 per 3 caster levels  
 - **Damage type:**              Magic  
 - **Train chance:**             50%  
-### Components:               Verbal, Somatic, Material
+### Components:               Verbal, Somatic, Material  
 ### Material components - 70 castings:  
 1. a nugget of platinum ore  
 2. a feather  

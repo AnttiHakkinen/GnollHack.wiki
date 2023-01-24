@@ -8,7 +8,7 @@
 - **Range:**                    25'  
   
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 5 castings:  
 1. a bone  
 ## Description:  

@@ -10,7 +10,7 @@
 - **Level bonus:**              4d6 per 3 caster levels  
 - **Damage type:**              Celestial  
 - **Train chance:**             50%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 50 castings:  
 1. a nugget of silver ore  
 2. a feather  

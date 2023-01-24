@@ -10,7 +10,7 @@
 - **Level bonus:**              1d6 per 2 caster levels  
 - **Damage type:**              Electrical  
 - **Train chance:**             50%  
-### Components:               Verbal, Somatic, Material
+### Components:               Verbal, Somatic, Material  
 ### Material components - 40 castings:  
 1. a nugget of copper ore  
 2. a feather  

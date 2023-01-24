@@ -10,7 +10,7 @@
 - **Level bonus:**              1d10 per 8 caster levels  
 - **Damage type:**              Physical  
 - **Train chance:**             100%  
-### Components:               Verbal, Somatic, Material
+### Components:               Verbal, Somatic, Material  
 ### Material components - 50 castings:  
 1. 4 stone pebbles  
 2. 2 pinches of sulfurous ash  

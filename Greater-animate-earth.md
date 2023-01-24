@@ -8,7 +8,7 @@
 - **Range:**                     0'  
   
 - **Train chance:**             100%  
-### Components:               Verbal, Somatic, Material
+### Components:               Verbal, Somatic, Material  
 ### Material components - 2 castings:  
 1. a jet stone  
 2. 4 stone pebbles  

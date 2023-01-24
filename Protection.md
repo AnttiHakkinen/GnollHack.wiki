@@ -8,7 +8,7 @@
 - **Range:**                     0'  
   
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 15 castings:  
 1. a nugget of iron ore  
 2. a piece of wood  

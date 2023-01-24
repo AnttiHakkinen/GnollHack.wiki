@@ -9,7 +9,7 @@
 - **Damage:**                   6d6  
   
 - **Train chance:**             100%  
-### Components:               Verbal, Somatic, Material
+### Components:               Verbal, Somatic, Material  
 ### Material components - 15 castings:  
 1. an aquamarine stone  
 ## Description:  

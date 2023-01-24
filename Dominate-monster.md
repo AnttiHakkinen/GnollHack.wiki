@@ -8,7 +8,7 @@
 - **Range:**                    40'  
   
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 7 castings:  
 1. an oracular toadstool  
 2. a sprig of wolfsbane  

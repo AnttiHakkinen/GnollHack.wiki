@@ -8,7 +8,7 @@
 - **Range:**                    60'  
   
 - **Train chance:**             50%  
-### Components:               Verbal, Somatic, Material
+### Components:               Verbal, Somatic, Material  
 ### Material components - 20 castings:  
 1. a thread of spider silk  
 ## Description:  

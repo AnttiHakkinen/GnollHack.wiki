@@ -9,7 +9,7 @@
 - **Damage:**                   8d8  
   
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 20 castings:  
 1. a pinch of sulfurous ash  
 ## Description:  

@@ -10,7 +10,7 @@
 - **Level bonus:**              1d6 per 2 caster levels  
 - **Damage type:**              Celestial  
 - **Train chance:**             50%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 70 castings:  
 1. a nugget of silver ore  
 2. a heap of sporal powder  

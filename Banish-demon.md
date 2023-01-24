@@ -10,7 +10,7 @@
   
 - **Damage type:**              Celestial  
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 3 castings:  
 1. a noncursed nugget of silver ore  
 2. a noncursed holy symbol as a catalyst  

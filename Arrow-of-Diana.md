@@ -10,7 +10,7 @@
 - **Level bonus:**              1d6 per caster level  
 - **Damage type:**              Magic  
 - **Train chance:**             20%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 3 castings:  
 1. any type of arrow  
 ## Description:  

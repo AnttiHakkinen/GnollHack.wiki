@@ -9,7 +9,7 @@
   
 - **Damage type:**              Disintegrating  
 - **Train chance:**             100%  
-### Components:               Verbal, Somatic, Material
+### Components:               Verbal, Somatic, Material  
 ### Material components - 4 castings:  
 1. a noncursed black pearl  
 ## Description:  

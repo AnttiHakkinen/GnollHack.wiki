@@ -10,7 +10,7 @@
 - **Level bonus:**              1d6 per 4 caster levels  
 - **Damage type:**              Fire  
 - **Train chance:**             20%  
-### Components:               Verbal, Somatic, Material
+### Components:               Verbal, Somatic, Material  
 ### Material components - 100 castings:  
 1. a pinch of sulfurous ash  
 ## Description:  

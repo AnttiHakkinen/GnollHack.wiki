@@ -8,7 +8,7 @@
 - **Range:**                     0'  
   
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 1 casting:  
 1. a thread of spider silk  
 2. a heap of sporal powder  

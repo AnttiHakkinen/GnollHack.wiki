@@ -10,7 +10,7 @@
 - **Level bonus:**              1d6 per caster level  
 - **Damage type:**              Cold  
 - **Train chance:**             20%  
-### Components:               Verbal, Somatic, Material
+### Components:               Verbal, Somatic, Material  
 ### Material components - 100 castings:  
 1. 2 nuggets of iron ore  
 2. a sapphire  

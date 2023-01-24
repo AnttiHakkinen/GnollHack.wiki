@@ -8,7 +8,7 @@
 - **Range:**                    80'  
   
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 30 castings:  
 1. a sprig of wolfsbane  
 ## Description:  

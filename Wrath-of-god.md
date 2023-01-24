@@ -10,7 +10,7 @@
 - **Level bonus:**              3d6 per 2 caster levels  
 - **Damage type:**              Celestial  
 - **Train chance:**             50%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 40 castings:  
 1. a nugget of mithril ore  
 2. a feather  

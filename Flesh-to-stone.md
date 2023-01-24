@@ -8,7 +8,7 @@
 - **Range:**                    40'  
   
 - **Train chance:**             100%  
-### Components:               Verbal, Somatic, Material
+### Components:               Verbal, Somatic, Material  
 ### Material components - 2 castings:  
 1. Any cockatrice-like corpse  
 2. 2 clumps of bat guano  

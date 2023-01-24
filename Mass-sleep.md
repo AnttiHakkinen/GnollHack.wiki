@@ -9,7 +9,7 @@
   
 - **Damage type:**              Sleep  
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 8 castings:  
 1. a mandrake root  
 2. a heap of sporal powder  

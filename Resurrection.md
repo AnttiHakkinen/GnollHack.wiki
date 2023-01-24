@@ -8,7 +8,7 @@
 - **Range:**                    30'  
   
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 1 casting:  
 1. a noncursed clove of garlic  
 2. a noncursed ginseng root  

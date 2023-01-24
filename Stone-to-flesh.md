@@ -8,7 +8,7 @@
 - **Range:**                    5'  
   
 - **Train chance:**             100%  
-### Components:               Verbal, Somatic, Material
+### Components:               Verbal, Somatic, Material  
 ### Material components - 5 castings:  
 1. a dragon fruit  
 ## Description:  

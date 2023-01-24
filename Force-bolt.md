@@ -10,7 +10,7 @@
 - **Level bonus:**              1d6 per 8 caster levels  
 - **Damage type:**              Magic  
 - **Train chance:**             20%  
-### Components:               Verbal, Somatic, Material
+### Components:               Verbal, Somatic, Material  
 ### Material components - 7 castings:  
 1. any type of crossbow bolt or quarrel  
 ## Description:  

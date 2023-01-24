@@ -8,7 +8,7 @@
 - **Range:**                    40'  
   
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 1 casting:  
 1. a nugget of orichalcum ore  
 ## Description:  

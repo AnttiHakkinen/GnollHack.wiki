@@ -9,7 +9,7 @@
   
 - **Damage type:**              Life draining  
 - **Train chance:**             20%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 100 castings:  
 1. a human skull  
 ## Description:  

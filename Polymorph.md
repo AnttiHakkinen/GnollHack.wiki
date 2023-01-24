@@ -8,7 +8,7 @@
 - **Range:**                    40'  
   
 - **Train chance:**             100%  
-### Components:               Verbal, Somatic, Material
+### Components:               Verbal, Somatic, Material  
 ### Material components - 12 castings:  
 1. chameleon corpse  
 ## Description:  

@@ -10,7 +10,7 @@
 - **Level bonus:**              1d6 per 2 caster levels  
 - **Damage type:**              Magic  
 - **Train chance:**             20%  
-### Components:               Verbal, Somatic, Material
+### Components:               Verbal, Somatic, Material  
 ### Material components - 60 castings:  
 1. any type of crossbow bolt or quarrel  
 2. a nugget of platinum ore  

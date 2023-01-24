@@ -8,7 +8,7 @@
 - **Range:**                     0'  
   
 - **Train chance:**             200%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 2 castings:  
 1. 2 pieces of wood  
 2. a clump of bat guano  

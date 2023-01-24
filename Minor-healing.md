@@ -10,7 +10,7 @@
   
 - **Damage type:**              Healing  
 - **Train chance:**             50%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 25 castings:  
 1. a ginseng root  
 ## Description:  

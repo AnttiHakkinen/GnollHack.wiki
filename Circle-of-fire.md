@@ -10,7 +10,7 @@
 - **Level bonus:**              1d6 per 3 caster levels  
 - **Damage type:**              Fire  
 - **Train chance:**             50%  
-### Components:               Verbal, Somatic, Material
+### Components:               Verbal, Somatic, Material  
 ### Material components - 90 castings:  
 1. a pinch of sulfurous ash  
 2. a heap of sporal powder  

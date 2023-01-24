@@ -9,7 +9,7 @@
   
 - **Damage type:**              Paralyzing  
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 6 castings:  
 1. a clump of bat guano  
 2. a thread of spider silk  

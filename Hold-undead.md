@@ -9,7 +9,7 @@
   
 - **Damage type:**              Celestial  
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 8 castings:  
 1. a clove of garlic  
 2. a thread of spider silk  

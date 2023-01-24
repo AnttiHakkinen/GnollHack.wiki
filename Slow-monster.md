@@ -9,7 +9,7 @@
   
 - **Damage type:**              Slowing  
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 10 castings:  
 1. a clump of bat guano  
 ## Description:  

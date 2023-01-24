@@ -10,7 +10,7 @@
 - **Level bonus:**              1d10 per 4 caster levels  
 - **Damage type:**              Cold  
 - **Train chance:**             20%  
-### Components:               Verbal, Somatic, Material
+### Components:               Verbal, Somatic, Material  
 ### Material components - 40 castings:  
 1. a nugget of iron ore  
 ## Description:  

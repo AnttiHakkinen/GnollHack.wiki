@@ -8,7 +8,7 @@
 - **Range:**                     0'  
   
 - **Train chance:**             100%  
-### Components:               Verbal, Material
+### Components:               Verbal, Material  
 ### Material components - 8 castings:  
 1. a noncursed clove of garlic  
 2. a noncursed nugget of orichalcum ore  

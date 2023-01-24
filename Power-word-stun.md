@@ -9,6 +9,7 @@
   
 - **Damage type:**              Stunning  
 - **Train chance:**             5%  
-### Components:               Verbal
-### No material components  ## Description:  
+### Components:               Verbal  
+### No material components  
+## Description:  
 Stuns the target
